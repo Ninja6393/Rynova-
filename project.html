@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rynova Contact</title>
+    <style>
+        :root {
+            /* Premium palette: deep navy + royal blue + subtle purple accent */
+            --primary: #4f46e5; 
+            --primary-dark: #3730a3;
+            --accent: #9333ea;
+            --bg: #0f172a;
+            --card: #111827;
+            --text: #e5e7eb;
+            --muted: #9ca3af;
+            --border: #1f2937;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f172a, #020617);
+            color: var(--text);
+            font-size: 16px;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 48px;
+            background-color: rgba(17,24,39,0.7);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        header h2 {
+            font-size: 22px;
+            font-weight: 600;
+        }
+
+        nav a {
+            margin: 0 14px;
+            text-decoration: none;
+            color: var(--muted);
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--primary);
+        }
+
+        .btn {
+            padding: 10px 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 500;
+            border: none;
+            transition: 0.3s;
+        }
+
+        .primary {
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            color: white;
+        }
+
+        .primary:hover {
+            opacity: 0.9;
+        }
+
+        .secondary {
+            background-color: transparent;
+            border: 1px solid var(--primary);
+            color: var(--primary);
+        }
+
+        .secondary:hover {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 70px 20px 40px;
+        }
+
+        .hero h2 {
+            font-size: 32px;
+        }
+
+        .hero p {
+            max-width: 600px;
+            margin: 10px auto;
+            color: var(--muted);
+            font-size: 15px;
+        }
+
+        .hero button {
+            margin: 12px 8px;
+        }
+
+        .form-container {
+            max-width: 720px;
+            margin: 30px auto;
+            padding: 30px;
+            background: rgba(17,24,39,0.8);
+            border-radius: 14px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+            backdrop-filter: blur(12px);
+        }
+
+        .form-container h3 {
+            text-align: center;
+            font-size: 22px;
+        }
+
+        .form-container p {
+            text-align: center;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .form-group {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 18px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            font-size: 14px;
+            background: #020617;
+            color: var(--text);
+        }
+
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+
+        textarea {
+            resize: none;
+            height: 110px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 18px;
+            background-color: rgba(17,24,39,0.7);
+            margin-top: 50px;
+            border-top: 1px solid var(--border);
+            font-size: 14px;
+            color: var(--muted);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>Rynova</h2>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Courses</a>
+        <a href="#">Contact</a>
+    </nav>
+    <div>
+        <button class="btn secondary">Career Program</button>
+        <button class="btn primary">Get Started</button>
+    </div>
+</header>
+
+<section class="hero">
+    <h2>Get in Touch with Us</h2>
+    <p>Ready to transform your digital presence? Let's discuss your project and create something amazing together.</p>
+    <button class="btn primary">Send Message</button>
+    <button class="btn secondary">Call Now</button>
+</section>
+
+<section class="form-container">
+    <h3>Send Us a Message</h3>
+    <p>Fill out the form below and we'll get back to you within 2 hours.</p>
+
+    <form>
+        <div class="form-group">
+            <input type="text" placeholder="First Name" required>
+            <input type="text" placeholder="Last Name" required>
+        </div>
+
+        <div class="form-group">
+            <input type="email" placeholder="Email" required>
+            <input type="tel" placeholder="Phone Number" required>
+        </div>
+
+        <div class="form-group">
+            <textarea placeholder="Your Message" required></textarea>
+        </div>
+
+        <button class="btn primary" style="width:100%;">Submit</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Rynova. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
